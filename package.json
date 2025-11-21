@@ -1,0 +1,26 @@
+{
+  "name": "based-gcmcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npm run build && node dist/src/index.js",
+    "dev": "TS_NODE_TRANSPILE_ONLY=1 node --loader ts-node/esm src/index.ts",
+    "token:bootstrap": "node --loader ts-node/esm scripts/bootstrap-token.ts",
+    "build": "tsc",
+    "test": "npm run build --if-present && node --test dist/tests/*.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.22.0",
+    "dotenv": "^16.4.5",
+    "googleapis": "^131.0.0",
+    "p-limit": "^5.0.0",
+    "p-retry": "^6.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

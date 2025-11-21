@@ -1,0 +1,29 @@
+# Node dependencies
+node_modules/
+
+# Build outputs
+dist/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Runtime data / temp files
+data/
+tmp/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Editor and OS clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
